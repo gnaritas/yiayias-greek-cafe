@@ -1,0 +1,62 @@
+{
+ "slug": "yiayias-greek-cafe",
+ "biz": "Yiayia's Greek Cafe",
+ "detail_name": "Yiayia\u2019s Greek Cafe",
+ "matched_name": "Yiayia\u2019s Greek Cafe",
+ "matched_addr": "6014 NE Glisan St, Portland, OR 97213",
+ "fid": "0x5495a1a0a6638265:0x22cdeb90bfb68cdd",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-11T02:26:27-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLwm5-IIrWVsrkn52Wf3_711r7Slnqne18wji10396YVo5rvmy-j-F310akfhxpaVTvCc5TmJ8SrcezOJUBjU1XNogPKixiV9UnuLy0WtXZFUtxJIE4qan-P22SaZvts7reKyALXDf55-_=w900-h675-p-k-no",
+   "bytes": 145516,
+   "w": 900,
+   "h": 675,
+   "sha256": "fb66eeca8cd8936a"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJjDNmb7ixGPkrf36cSvv0PZdTYkcxWgbxOFpoL3BXO0BQlSXM_FvW5sIVq1f-CI0QpAJy9bwpoLcu8LW3DNWE_S1-V063fzutrVZqCYbl9KOhEd6RE8qVxEgQGnV68uX3wp6Aq-EzpSGJ=w900-h675-p-k-no",
+   "bytes": 58658,
+   "w": 900,
+   "h": 675,
+   "sha256": "c65cf85d36c4e500"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcGwy28iYGui--S1Ro9LTgtX67NPDy2ONSe9MAVzXWnkN3GiZSoEuE9lgnzVnPG8StVcueGHpkxWWWsyKIMEl4UOO81kf4yUPbkXkxLPCyld0RN9KtJykaBqlS2lT25yqYLgRIedO8KIi2c=w900-h675-p-k-no",
+   "bytes": 144611,
+   "w": 900,
+   "h": 675,
+   "sha256": "537a0332656fdec2"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLffnAk-MSfX-LgGlU4b6yIfBgL-JhizK332bmyI4BfHPUz_S03nt_Q8kwK8CgtFiv9JHYd_LUn92sKjTzy7S-WK5v8rRbOnHPt4Nc-_Lbbbh0cyykopW6-ZMdt0Gx6RWU5Dm4kWm-1jue4f=w900-h675-p-k-no",
+   "bytes": 119382,
+   "w": 900,
+   "h": 675,
+   "sha256": "8bf2b24f8af57247"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxpYVbhBwXMvRdTnQoW1ScYU6QDvitawYIUWkQ3CwNDc_udMZGTytt5G27jwWEw4NMNTx6b6G5VTlcKsDvWLWPaTiIEo3dZuJZXYf9tAHwobb7ZOwCRwtd20uBYHFh2grBSzGyDXw4Ycbq=w900-h675-p-k-no",
+   "bytes": 92217,
+   "w": 900,
+   "h": 675,
+   "sha256": "ed1e28ad02c4ebe0"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLeLNfmG4JeSOrisLX1s3eJ-vscf0n71yVimw91boA9MkxQzucNeCnN5i2v13TWKVF73x5c26G4aS1eDdGn-0I5GhieWYcQHGMZQJ1LzZCgk4UqCuSwHOp3l6QwCGRjKKgMcqQUQWoaaQhOL=w900-h675-p-k-no",
+   "bytes": 83863,
+   "w": 900,
+   "h": 675,
+   "sha256": "09d221371ae9ef4b"
+  }
+ ],
+ "photos_available_on_listing": 8
+}
