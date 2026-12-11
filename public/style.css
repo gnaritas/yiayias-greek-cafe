@@ -1,0 +1,117 @@
+/* Yiayia's Greek Cafe — Portland OR. Template v2 hand-rolled, 2026-12-11 (t_b572d50d).
+   Aegean palette: deep sea, limestone cream, olive, honey. Greek-key border motif. */
+:root{
+  --ink:#152733; --ink2:#31485c;
+  --sea:#1b4965; --sea2:#12374d; --sea3:#0d2a3d;
+  --cream:#f5efe0; --cream2:#e9dfc8; --paper:#fcf8ee;
+  --olive:#6f7f38; --olive2:#57652c;
+  --gold:#c9962e; --gold2:#a87b1f;
+  --clay:#b85c38;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;background:var(--cream);color:var(--ink);line-height:1.58;font-size:17px}
+img{max-width:100%;height:auto}
+a{color:var(--sea)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--cream);padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+
+/* header — deep sea with honey key-line */
+.top{background:var(--sea3);color:var(--cream);border-bottom:3px solid var(--gold);position:relative}
+.top::after{content:"";display:block;height:7px;background:
+  repeating-linear-gradient(90deg,
+    var(--gold) 0 14px, transparent 14px 20px,
+    var(--gold) 20px 24px, transparent 24px 44px);}
+.topwrap{display:flex;align-items:center;gap:18px;padding-top:13px;padding-bottom:13px;flex-wrap:wrap}
+.brand{color:var(--cream);text-decoration:none;font-weight:700;font-size:1.28rem;letter-spacing:.02em;white-space:nowrap}
+.brand .cup{display:inline-block;width:1em;height:1em;border:.16em solid var(--gold);border-radius:0 0 .45em .45em;border-top-width:.1em;margin-right:.45em;vertical-align:-.12em;position:relative}
+.brand .cup::after{content:"";position:absolute;right:-.42em;top:.1em;width:.34em;height:.42em;border:.14em solid var(--gold);border-left:none;border-radius:0 .4em .4em 0}
+.nav{display:flex;gap:13px;flex-wrap:wrap;margin-left:auto}
+.nav a{color:var(--cream);text-decoration:none;font-weight:600;font-size:.94rem;padding:6px 2px;border-bottom:3px solid transparent}
+.nav a.on,.nav a:hover{border-bottom-color:var(--gold)}
+.btn{display:inline-block;background:var(--olive);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:6px;border:2px solid var(--olive)}
+.btn:hover{background:var(--olive2);border-color:var(--olive2)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--cream)}
+.top .btn-ghost{color:var(--cream);border-color:var(--cream)}
+.top .btn-ghost:hover{background:var(--cream);color:var(--ink)}
+
+/* hero — limestone with olive speckle, meander-framed art panel */
+.hero{background:var(--cream);border-bottom:3px solid var(--sea3);position:relative}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.4;background-image:radial-gradient(rgba(111,127,56,.18) 1.2px,transparent 1.6px),radial-gradient(rgba(27,73,101,.14) 1.1px,transparent 1.5px);background-size:53px 47px,67px 59px;background-position:0 0,29px 37px}
+.herogrid{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:center;padding-top:48px;padding-bottom:48px;position:relative}
+.kicker{text-transform:uppercase;letter-spacing:.15em;font-weight:700;color:var(--olive2);font-size:.8rem;margin-bottom:10px}
+h1{font-size:clamp(2rem,4.6vw,3.15rem);line-height:1.12;font-weight:700;letter-spacing:-.01em;margin-bottom:14px}
+.lede{font-size:1.08rem;max-width:58ch;margin-bottom:18px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.artpanel{background:var(--sea);border-radius:12px;border:3px solid var(--sea3);padding:22px;position:relative;overflow:hidden;min-height:250px;box-shadow:7px 7px 0 var(--sea3);display:flex;align-items:center;justify-content:center}
+.artpanel::before{content:"";position:absolute;inset:8px;border:2px dashed rgba(245,239,224,.4);border-radius:8px;pointer-events:none}
+.cupart{position:relative;z-index:2;width:min(200px,74%)}
+
+/* stats strip */
+.strip{background:var(--sea3);color:var(--cream)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-top:18px;padding-bottom:18px;text-align:center}
+.stats b{display:block;font-size:1.4rem;color:var(--gold)}
+.stats span{font-size:.92rem;opacity:.9}
+
+/* sections */
+.sect{padding:44px 0}
+.sect-alt{background:var(--cream2);border-top:3px solid var(--sea3);border-bottom:3px solid var(--sea3)}
+.sect h2{font-size:1.7rem;margin-bottom:18px;letter-spacing:-.01em}
+.sect h3{font-size:1.18rem;margin-bottom:8px}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--paper);border:3px solid var(--ink);border-radius:10px;padding:18px;box-shadow:5px 5px 0 rgba(21,39,51,.22)}
+.card p{margin-bottom:10px}
+.card .more{font-weight:700;text-decoration:none;color:var(--olive2)}
+.card .more:hover{text-decoration:underline}
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:start}
+.quote{border-left:5px solid var(--gold);background:var(--paper);padding:12px 16px;margin:14px 0;border-radius:0 8px 8px 0}
+.quote p{font-style:italic}
+.quote cite{display:block;font-style:normal;font-size:.88rem;color:var(--ink2);margin-top:6px}
+.note{font-size:.95rem;color:var(--ink2)}
+.mapbox{border:3px solid var(--ink);border-radius:10px;overflow:hidden;box-shadow:5px 5px 0 rgba(21,39,51,.22)}
+.mapbox iframe{display:block;width:100%;height:320px;border:0}
+
+/* menu list */
+.mlist{list-style:none;margin:10px 0 18px}
+.mlist li{padding:9px 0;border-bottom:1px dashed rgba(21,39,51,.28)}
+.mlist li b{color:var(--sea)}
+.mlist li span{display:block;font-size:.93rem;color:var(--ink2)}
+.tag{display:inline-block;background:var(--olive);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:2px 7px;margin-left:8px;vertical-align:middle}
+.tag-sea{background:var(--sea)}
+
+/* form */
+.form{background:var(--paper);border:3px solid var(--ink);border-radius:10px;padding:20px;box-shadow:5px 5px 0 rgba(21,39,51,.22);max-width:560px}
+.form label{display:block;font-weight:700;margin:12px 0 4px;font-size:.95rem}
+.form input,.form textarea{width:100%;padding:10px;border:2px solid var(--ink2);border-radius:6px;font:inherit;background:#fff}
+.form textarea{min-height:120px;resize:vertical}
+.form button{margin-top:16px;background:var(--olive);color:#fff;border:2px solid var(--olive);font-weight:700;padding:11px 22px;border-radius:6px;cursor:pointer;font-family:inherit}
+.form button:hover{background:var(--olive2)}
+.napline{margin:14px 0}
+
+/* footer — deep sea */
+.foot{background:var(--sea3);color:var(--cream);border-top:6px double var(--gold);margin-top:30px}
+.footgrid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:22px;padding-top:30px;padding-bottom:22px}
+.footbrand{font-weight:700;font-size:1.15rem;margin-bottom:8px}
+.foothead{font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.1em;font-size:.8rem;margin-bottom:8px}
+.footline{font-size:.93rem;opacity:.92;margin-bottom:5px}
+.foot a{color:var(--cream)}
+.copy{border-top:1px solid rgba(245,239,224,.25);margin:0;padding-top:14px;padding-bottom:20px;text-align:center;font-size:.85rem;opacity:.8}
+
+/* pages */
+.pagehead{background:var(--sea);color:var(--cream);border-bottom:3px solid var(--gold)}
+.pagehead .wrap{padding-top:34px;padding-bottom:30px}
+.pagehead h1{font-size:clamp(1.7rem,3.6vw,2.5rem);margin-bottom:8px}
+.pagehead p{max-width:64ch;opacity:.95}
+.crumbs{font-size:.85rem;opacity:.85;margin-bottom:10px}
+.crumbs a{color:var(--cream)}
+.telcta{font-size:1.05rem;margin-top:14px}
+.telcta a{color:var(--gold);font-weight:700;text-decoration:none}
+
+@media (max-width:880px){
+  .herogrid,.split,.cards3,.footgrid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;gap:8px}
+  .nav{margin-left:0}
+  .artpanel{min-height:200px}
+}

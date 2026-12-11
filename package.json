@@ -1,0 +1,8 @@
+{
+  "name": "yiayias-greek-cafe-site",
+  "version": "1.0.0",
+  "description": "Yiayia's Greek Cafe — Portland OR (t_b572d50d) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
